@@ -1,0 +1,11 @@
+.form
+{
+  width: 550px;
+  height: 300px;
+  background-color: black;
+  word-break: break-all;
+  padding: 15px;
+  font-size: 20px;
+  margin-left: 500px;
+  word-spacing: 20px;
+}
